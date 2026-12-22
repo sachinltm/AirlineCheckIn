@@ -1,0 +1,1 @@
+module.exports = function(config) { config.set({frameworks:['jasmine'],plugins:['karma-jasmine','karma-chrome-launcher','karma-jasmine-html-reporter'],reporters:['progress','kjhtml'],browsers:['ChromeHeadless'],singleRun:true}); };
